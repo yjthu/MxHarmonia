@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mxharmonia"
+version = "0.1.0"
+description = "MxHarmonia: deterministic, clean-room batch integration for single-cell embeddings (Harmony-style method, native C++/OpenMP core)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "MxHarmonia contributors" }]
+keywords = [
+  "single-cell",
+  "batch-integration",
+  "batch-correction",
+  "harmony",
+  "spatial-transcriptomics",
+  "bioinformatics",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: C++",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+anndata = ["anndata>=0.9", "pandas>=1.5"]
+sklearn = ["scikit-learn>=1.1"]
+all = ["anndata>=0.9", "pandas>=1.5", "scikit-learn>=1.1"]
+dev = ["pytest>=7.0", "anndata>=0.9", "pandas>=1.5", "scikit-learn>=1.1"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mxharmonia = ["csrc/*.cpp"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

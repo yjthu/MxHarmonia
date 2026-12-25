@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use MxHarmonia, please cite this software and the Harmony method paper."
+type: software
+title: "MxHarmonia"
+version: "0.1.0"
+date-released: "2026-12-26"
+license: "Apache-2.0"
+repository-code: "https://github.com/yjthu/MxHarmonia"
+abstract: "Deterministic, clean-room batch integration for single-cell PCA embeddings: C++/OpenMP native kernel with a pure-Python fallback."
+keywords:
+  - single-cell
+  - batch integration
+  - batch correction
+  - bioinformatics
+authors:
+  - name: "MxHarmonia contributors"
+preferred-citation:
+  type: article
+  title: "Fast, sensitive and accurate integration of single cell data with Harmony"
+  authors:
+    - family-names: "Korsunsky"
+      given-names: "Ilya"
+    - family-names: "Millard"
+      given-names: "Nghia"
+    - family-names: "Fan"
+      given-names: "Jean"
+    - family-names: "Slowikowski"
+      given-names: "Kamil"
+    - family-names: "Zhang"
+      given-names: "Fan"
+    - family-names: "Wei"
+      given-names: "Kevin"
+    - family-names: "Baglaenko"
+      given-names: "Yuriy"
+    - family-names: "Brenner"
+      given-names: "Michael"
+    - family-names: "Loh"
+      given-names: "Po-ru"
+    - family-names: "Raychaudhuri"
+      given-names: "Soumya"
+  journal: "Nature Methods"
+  volume: 16
+  pages: "1289-1296"
+  year: 2019
+  doi: "10.1038/s41592-019-0619-0"
